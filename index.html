@@ -3714,6 +3714,29 @@ main,
   }
 }
 
+
+/* Abdullah fixes 2026-12-30: no ID banner / tracking brackets; phone hero fits */
+.hud__c, .hud__tag--top { display: none !important; }
+.hud__tag--bottom { right: auto; left: 50%; transform: translateX(-50%); white-space: nowrap; }
+@media (max-width: 720px) {
+  .header { mix-blend-mode: normal; background: rgba(7,8,11,.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+  .hero { padding-top: calc(var(--header-h) + 10px); }
+  .hero__name { font-size: calc(clamp(2.55rem, 13.2vw, 3.55rem) * var(--name-fit, 1)); }
+  .hero__title { margin-top: 8px; font-size: 1.04rem; line-height: 1.18; max-width: 26ch; }
+  .hero__stage { height: clamp(300px, 43svh, 400px); margin-top: 2px; }
+  .hero__marquee { bottom: 3%; }
+  .marquee__word { font-size: clamp(3.1rem, 16.5vw, 4.4rem); }
+  .hero__orb { --orb: 102px; grid-area: stage; justify-self: end; align-self: end; margin: 0 14px 6px 0; z-index: 6; }
+  .hero__pitch { padding-top: 14px; }
+  .hero__intro { font-size: .98rem; line-height: 1.5; }
+  .hero__foot { padding-top: 16px; gap: 8px; }
+  .grim__bubble { max-width: 168px; font-size: .8rem; }
+}
+@media (max-width: 720px) and (max-height: 620px) {
+  .hero { min-height: auto; }
+  .hero__name { font-size: calc(clamp(2.2rem, 11.5vw, 3rem) * var(--name-fit, 1)); }
+  .hero__stage { height: clamp(250px, 52svh, 340px); }
+}
 </style>
     <style>:root { --name-fit: 0.950; --alias-fit: 0.938; --contact-fit: 1.000; }</style>
     <script>
@@ -3900,10 +3923,7 @@ main,
             </div>
             <canvas class="portrait__lens" aria-hidden="true" data-portrait-canvas></canvas>
             <div class="hud" aria-hidden="true" data-hud>
-              <span class="hud__c hud__c--tl"></span><span class="hud__c hud__c--tr"></span>
-              <span class="hud__c hud__c--bl"></span><span class="hud__c hud__c--br"></span>
-              <span class="hud__tag hud__tag--top">ID · Abdullah</span>
-              <span class="hud__tag hud__tag--bottom"><i></i>Status · online</span>
+                            <span class="hud__tag hud__tag--bottom"><i></i>Status · online</span>
             </div>
           </figure>
         </div>
