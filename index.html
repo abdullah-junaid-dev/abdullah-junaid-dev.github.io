@@ -3715,6 +3715,12 @@ main,
 }
 
 
+/* Abdullah fix 2026-12-30: preloader shows full name */
+.preloader__word { text-align: center; font-size: calc(clamp(3.4rem, 15vw, 11rem) * var(--alias-fit, 1)); }
+.preloader__line { display: block; }
+@media (max-width: 720px) {
+  .preloader__word { font-size: clamp(3.6rem, 19vw, 5.2rem); line-height: .95; }
+}
 /* Abdullah fixes 2026-12-30: no ID banner / tracking brackets; phone hero fits */
 .hud__c, .hud__tag--top { display: none !important; }
 .hud__tag--bottom { right: auto; left: 50%; transform: translateX(-50%); white-space: nowrap; }
@@ -3859,7 +3865,7 @@ main,
     <a class="skip-link" href="#main">Skip to content</a>
 
     <div class="preloader" aria-hidden="true" data-preloader>
-      <span class="preloader__word">Abdullah</span>
+      <span class="preloader__word"><span class="preloader__line">Abdullah</span><span class="preloader__line">Junaid</span></span>
       <span class="preloader__pct"><span data-preloader-pct>0</span>%</span>
     </div>
 
