@@ -1769,6 +1769,28 @@ main,
   stroke-width: 1;
 }
 
+.viz__preview { fill: rgba(var(--signal-rgb), 0.1); stroke: rgba(var(--signal-rgb), 0.45); }
+.viz__play { fill: var(--ember); }
+.viz__subtitle { fill: rgba(236, 238, 244, 0.85); }
+.viz__phone { fill: #0d1019; stroke: rgba(var(--ice-rgb), 0.6); stroke-width: 1.5; }
+.viz__phone-bar { fill: rgba(232, 235, 245, 0.35); }
+.viz__quote rect { fill: rgba(236, 238, 244, 0.75); }
+.viz__phone-dot { fill: var(--ember); }
+.viz__clips rect { stroke: rgba(232, 235, 245, 0.25); }
+.viz__clips .m1 { fill: rgba(var(--ember-rgb), 0.55); }
+.viz__clips .m2 { fill: rgba(var(--signal-rgb), 0.45); }
+.viz__clips .m3 { fill: rgba(var(--ice-rgb), 0.4); }
+.viz__clips .m4 { fill: rgba(var(--ember-rgb), 0.35); }
+.viz__clips .m5 { fill: rgba(var(--signal-rgb), 0.3); }
+.viz__wave rect { fill: rgba(var(--ice-rgb), 0.55); transform-box: fill-box; transform-origin: 50% 50%; animation: wave-pulse 1.2s var(--ease-io) infinite alternate; }
+.viz__wave rect:nth-child(3n) { animation-delay: 0.2s; fill: var(--ember); }
+.viz__wave rect:nth-child(4n) { animation-delay: 0.4s; }
+@keyframes wave-pulse { from { transform: scaleY(0.55); } to { transform: scaleY(1.15); } }
+.viz__playhead { animation: playhead 4.8s var(--ease-io) infinite; }
+.viz__playhead path { stroke: var(--ember); stroke-width: 2; }
+.viz__playhead-tip { fill: var(--ember); stroke: none; }
+@keyframes playhead { 0% { transform: translateX(0); opacity: 0; } 8% { opacity: 1; } 88% { transform: translateX(252px); opacity: 1; } 100% { transform: translateX(252px); opacity: 0; } }
+
 /* ---------- Work ---------- */
 
 .projects {
@@ -3811,7 +3833,7 @@ main,
               "AI Automation",
               "Social Media Engineering",
               "Video Editor",
-              "Writer",
+              "Researcher",
               "Developer",
               "Cisco CCNA",
               "GIS"
@@ -3960,7 +3982,7 @@ main,
           </div>
 
           <div class="hero__pitch" data-hero-in>
-            <p class="hero__intro">Writer and social media engineer by craft, data analyst by habit. I build AI automation that collects, checks and posts on schedule, so the work runs itself.</p>
+            <p class="hero__intro">Researcher and social media engineer by craft, data analyst by habit. I build AI automation that collects, checks and posts on schedule, so the work runs itself.</p>
             <a class="arrow-link" href="#stack"><span data-roll>See the stack</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-d" /></svg></a>
           </div>
         </div>
@@ -4012,7 +4034,7 @@ main,
           <div class="about__grid">
 
             <div class="about__copy">
-              <p data-reveal>I'm an Archaeology student at Jahangirnagar University who works where data, AI and social media meet. Fieldwork taught me to read landscapes; automation taught me to make machines do the repetitive reading. Writing and social media engineering are how the results reach people.</p>
+              <p data-reveal>I'm an Archaeology student at Jahangirnagar University who works where data, AI and social media meet. As a researcher, fieldwork taught me to read landscapes; automation taught me to make machines do the repetitive reading. Research and social media engineering are how the results reach people.</p>
               <p data-reveal>Practical systems, clearly presented: that is the whole brief, every time. Cisco CCNA and GIS cover the infrastructure and mapping side of the stack.</p>
               <p data-reveal class="about__sign">— Abdullah Junaid</p>
             </div>
@@ -4026,7 +4048,7 @@ main,
           <header class="section-head">
             <p class="label">What I build</p>
             <h2 id="build-title" class="h2" data-split>Four things I could build in my sleep.</h2>
-            <p class="section-head__aside" data-reveal>Four kinds of work, start to finish. Writing and social media engineering run through all of them.</p>
+            <p class="section-head__aside" data-reveal>Four kinds of work, start to finish. Research and social media engineering run through all of them.</p>
           </header>
 
           <ol class="rows" data-rows>
@@ -4047,8 +4069,8 @@ main,
             </li>
             <li class="row" data-viz="3">
               <span class="row__no">04</span>
-              <h3 class="row__title">Design</h3>
-              <p class="row__desc">Beat-synced video editing and visual systems built to hold a phone screen.</p>
+              <h3 class="row__title">Media</h3>
+              <p class="row__desc">Beat-synced montages, mobile-first quote videos and social content made to be finished — every cut on the beat, every subtitle dead-centre.</p>
             </li>
           </ol>
         </div>
@@ -4078,13 +4100,27 @@ main,
               <rect class="viz__caret" x="88" y="132" width="3" height="12" />
               <g class="viz__labels"><text x="232" y="160">build passing</text></g>
             </svg>
-            <svg class="viz viz--design" viewBox="0 0 320 200" data-viz-panel>
-              <g class="viz__grid"><path d="M40 40 H280 M40 100 H280 M40 160 H280 M80 20 V180 M160 20 V180 M240 20 V180" /></g>
-              <circle class="viz__shape s1" cx="96" cy="100" r="32" />
-              <rect class="viz__shape s2" x="128" y="68" width="64" height="64" rx="6" />
-              <path class="viz__shape s3" d="M240 66 L274 132 H206 Z" />
-              <path class="viz__pointer" d="M0 0 L0 16 L4 12 L8 20 L11 18 L7 11 L13 11 Z"><animateMotion dur="4.4s" repeatCount="indefinite" path="M110 150 C 150 60, 200 160, 240 100 S 140 40, 110 150" /></path>
-              <g class="viz__labels"><text x="160" y="194">pixel-perfect</text></g>
+            <svg class="viz viz--media" viewBox="0 0 320 200" data-viz-panel>
+              <rect class="viz__window" x="22" y="16" width="276" height="152" rx="6" />
+              <rect class="viz__preview" x="34" y="28" width="168" height="82" rx="4" />
+              <path class="viz__play" d="M110 54 L132 69 L110 84 Z" />
+              <rect class="viz__subtitle" x="72" y="94" width="92" height="9" rx="4.5" />
+              <rect class="viz__phone" x="232" y="26" width="46" height="88" rx="9" />
+              <rect class="viz__phone-bar" x="248" y="32" width="14" height="3" rx="1.5" />
+              <g class="viz__quote"><rect x="241" y="52" width="28" height="5" rx="2.5" /><rect x="245" y="62" width="20" height="5" rx="2.5" /><rect x="243" y="72" width="24" height="5" rx="2.5" /></g>
+              <circle class="viz__phone-dot" cx="255" cy="100" r="5" />
+              <g class="viz__clips">
+                <rect class="m1" x="34" y="122" width="52" height="13" rx="3" />
+                <rect class="m2" x="90" y="122" width="38" height="13" rx="3" />
+                <rect class="m3" x="132" y="122" width="64" height="13" rx="3" />
+                <rect class="m4" x="200" y="122" width="44" height="13" rx="3" />
+                <rect class="m5" x="248" y="122" width="38" height="13" rx="3" />
+              </g>
+              <g class="viz__wave">
+                <rect x="38" y="146" width="3" height="10" /><rect x="48" y="143" width="3" height="16" /><rect x="58" y="148" width="3" height="6" /><rect x="68" y="141" width="3" height="20" /><rect x="78" y="145" width="3" height="12" /><rect x="88" y="142" width="3" height="18" /><rect x="98" y="147" width="3" height="8" /><rect x="108" y="140" width="3" height="22" /><rect x="118" y="145" width="3" height="12" /><rect x="128" y="143" width="3" height="16" /><rect x="138" y="148" width="3" height="6" /><rect x="148" y="141" width="3" height="20" /><rect x="158" y="146" width="3" height="10" /><rect x="168" y="142" width="3" height="18" /><rect x="178" y="147" width="3" height="8" /><rect x="188" y="140" width="3" height="22" /><rect x="198" y="145" width="3" height="12" /><rect x="208" y="143" width="3" height="16" /><rect x="218" y="148" width="3" height="6" /><rect x="228" y="141" width="3" height="20" /><rect x="238" y="146" width="3" height="10" /><rect x="248" y="142" width="3" height="18" /><rect x="258" y="147" width="3" height="8" /><rect x="268" y="144" width="3" height="14" /><rect x="278" y="148" width="3" height="6" />
+              </g>
+              <g class="viz__playhead"><path d="M34 116 V166" /><path class="viz__playhead-tip" d="M28 110 H40 L34 118 Z" /></g>
+              <g class="viz__labels"><text x="160" y="190">every cut on the beat</text></g>
             </svg>
           </div>
         </div>
@@ -4095,12 +4131,12 @@ main,
       <div class="bands" aria-hidden="true">
         <div class="band band--dark" data-marquee data-direction="-1">
           <div class="marquee__row" data-marquee-row>
-            <div class="marquee__set"><span>Data</span><svg class="band__spark"><use href="#i-spark" /></svg><span>AI Automation</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Social Media</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Video</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Writing</span><svg class="band__spark"><use href="#i-spark" /></svg></div>
+            <div class="marquee__set"><span>Data</span><svg class="band__spark"><use href="#i-spark" /></svg><span>AI Automation</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Social Media</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Video</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Research</span><svg class="band__spark"><use href="#i-spark" /></svg></div>
           </div>
         </div>
         <div class="band band--ember" data-marquee data-direction="1">
           <div class="marquee__row" data-marquee-row>
-            <div class="marquee__set"><span>Writer</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Data Analyst</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Developer</span><svg class="band__spark"><use href="#i-spark" /></svg><span>AI Automation</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Social Media Engineering</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Video Editor</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Cisco CCNA</span><svg class="band__spark"><use href="#i-spark" /></svg><span>GIS</span><svg class="band__spark"><use href="#i-spark" /></svg></div>
+            <div class="marquee__set"><span>Researcher</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Data Analyst</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Developer</span><svg class="band__spark"><use href="#i-spark" /></svg><span>AI Automation</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Social Media Engineering</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Video Editor</span><svg class="band__spark"><use href="#i-spark" /></svg><span>Cisco CCNA</span><svg class="band__spark"><use href="#i-spark" /></svg><span>GIS</span><svg class="band__spark"><use href="#i-spark" /></svg></div>
           </div>
         </div>
       </div>
@@ -4120,7 +4156,7 @@ main,
           </div>
 
           <dl class="toolbox">
-            <div data-reveal><dt>Skills</dt><dd>Writer, Data Analyst, Developer, AI Automation, Social Media Engineering, Video Editor, Cisco CCNA, GIS</dd></div>
+            <div data-reveal><dt>Skills</dt><dd>Researcher, Data Analyst, Developer, AI Automation, Social Media Engineering, Video Editor, Cisco CCNA, GIS</dd></div>
             <div data-reveal><dt>Languages</dt><dd>Python, R, SQL</dd></div>
             <div data-reveal><dt>Field</dt><dd>Archaeology, Jahangirnagar University, Remote Sensing, Rivers</dd></div>
           </dl>
@@ -4316,9 +4352,9 @@ const SITE = {
   },
   "tools": [
     {
-      "name": "Writer",
+      "name": "Research",
       "tier": 1,
-      "color": "#ff6b3d",
+      "color": "#c084fc",
       "path": null
     },
     {
@@ -4382,7 +4418,7 @@ const SITE = {
       "path": null
     },
     {
-      "name": "Design",
+      "name": "Media",
       "tier": 2,
       "color": "#f2efe9",
       "path": null
@@ -4396,7 +4432,7 @@ const SITE = {
         "text": "yo, i'm grim. Abdullah Junaid's ghost. tap me, i know everything here."
       },
       "build": {
-        "text": "automation, data, code, design. writing and social run through all of it.",
+        "text": "automation, data, code, media. research and social run through all of it.",
         "topic": "who"
       },
       "work": {
@@ -4459,7 +4495,7 @@ const SITE = {
         "q": "Who's Abdullah Junaid?",
         "a": [
           "Abdullah Junaid. Data Analyst & AI-Automation Expert from Bangladesh from Dhaka, Bangladesh.",
-          "abdullah builds data + AI systems in dhaka. writer, analyst, automation, video."
+          "abdullah builds data + AI systems in dhaka. researcher, analyst, automation, video."
         ],
         "actions": [
           {
@@ -4484,7 +4520,7 @@ const SITE = {
       "stack": {
         "q": "What's Abdullah Junaid's stack?",
         "a": [
-          "eight skills in the stack, ccna and gis included.",
+          "eight skills in the stack, researcher, ccna and gis included.",
           "there's a pit full of logos down there. you can throw them."
         ],
         "actions": [
